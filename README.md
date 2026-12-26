@@ -1,2 +1,6 @@
-# Python-Module-2
-Random Name Selector  Use the random module to pick a winner from a list of names.
+import random
+
+names = ["Jeevan","Kumar","John"]
+a = random.choice(names)
+
+print(f"Random NAme: {a} ")
